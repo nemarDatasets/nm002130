@@ -1,0 +1,22 @@
+{
+  "Name": "Strong and Weak primeability analyses",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Gilmore, Adrian"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.7910/DVN/MXW0OY"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.7910/DVN/MXW0OY",
+      "Version": "1"
+    }
+  ],
+  "EthicsApprovals": [
+    "exempt:Open de-identified public dataset 10.7910/dvn/mxw0oy - no new human subjects enrollment; source indicates public reuse - see https://doi.org/10.7910/DVN/MXW0OY"
+  ],
+  "Version": "1.0.0"
+}

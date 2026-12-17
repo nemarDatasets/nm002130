@@ -1,0 +1,9 @@
+{
+  "TaskName": "rest",
+  "SamplingFrequency": 250.0,
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": "n/a",
+  "RecordingType": "continuous",
+  "EEGReference": "n/a",
+  "EEGChannelCount": 40
+}
