@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Strong and Weak primeability analyses",
-  "description": "An incomplete derivative of the Strong and Weak primeability analyses dataset, containing eight BrainVision exports from an overt object naming study of induced EEG power. The source analysis compares novel and repeated objects, split into strongly and weakly primeable items, in 40 participants. The conversion lost the original variable names and axis definitions, so the exports should not be used as participant recordings or for quantitative analysis.",
-  "methods_description": "The source study recorded EEG with a Magstim EGI 256-electrode net and Net Amps 400 amplifier, with Cz reference and 1,000 Hz sampling. Participants named pictured objects aloud. Induced power was estimated in cortical regions before deposition. The derivative export serialized selected numeric arrays from MATLAB files to BrainVision format using pybv.",
+  "description": "An incomplete derivative of induced EEG power analyses from an overt object naming study, comparing strongly and weakly primeable objects across novel and repeated presentations. It contains eight BrainVision exports of numeric arrays converted from MATLAB source-space analyses. Variable names and axis definitions were lost in conversion, so the exports are not suitable for quantitative analysis or as participant recordings.",
+  "methods_description": "The source study recorded EEG with a Magstim EGI 256-electrode net and Net Amps 400 amplifier (Cz reference, 1,000 Hz sampling) while participants named pictured objects aloud. Induced power was estimated in cortical regions by the original authors. The derivative converter selected the largest numeric array from readable MATLAB files and wrote the first eight as BrainVision files with generic row names.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -26,6 +26,9 @@
     },
     {
       "term": "oscillations"
+    },
+    {
+      "term": "derivative dataset"
     }
   ],
   "related_identifiers": [
@@ -47,7 +50,7 @@
     {
       "identifier": "10.1038/s42003-026-10668-0",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -68,5 +71,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "c9f3989b61a5b30280402525af03415a794740cdfbec18a3f517884c094a2488"
+  "source_hash": "83586a92d1d06004082a45881167772fe28638a2f67eb8699fb7d15398be0eb3"
 }
