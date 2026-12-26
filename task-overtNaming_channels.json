@@ -1,0 +1,6 @@
+{
+  "Description": "Rows in a derived power array. E labels index matrix rows and do not locate scalp electrodes.",
+  "description": {
+    "Description": "Interpretation and limits of each row label."
+  }
+}

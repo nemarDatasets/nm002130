@@ -1,2 +1,5 @@
-1.0.0 2026-12-17
+1.0.1	2026-12-26
+  - Identify overt naming and derived power, explain array selection and limitations, and correct acquisition, source, ethics and license documentation.
+
+1.0.0	2026-12-17
   - Initial BIDS import from 10.7910/dvn/mxw0oy.

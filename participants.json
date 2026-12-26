@@ -1,6 +1,6 @@
 {
   "participant_id": {
-    "Description": "Participant identifier"
+    "Description": "Legacy export folder identifier assigned per array. It cannot be interpreted as a verified individual participant."
   },
   "age": {
     "Description": "Age",
