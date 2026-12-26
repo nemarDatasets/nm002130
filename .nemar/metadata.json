@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Strong and Weak primeability analyses",
-  "description": "An incomplete derivative of induced EEG power analyses from an overt object naming study, comparing strongly and weakly primeable objects across novel and repeated presentations. It contains eight BrainVision exports of numeric arrays converted from MATLAB source-space analyses. Variable names and axis definitions were lost in conversion, so the exports are not suitable for quantitative analysis or as participant recordings.",
-  "methods_description": "The source study recorded EEG with a Magstim EGI 256-electrode net and Net Amps 400 amplifier (Cz reference, 1,000 Hz sampling) while participants named pictured objects aloud. Induced power was estimated in cortical regions by the original authors. The derivative converter selected the largest numeric array from readable MATLAB files and wrote the first eight as BrainVision files with generic row names.",
+  "description": "An incomplete derivative of source-space induced EEG power analyses from an overt object naming study, comparing strongly and weakly primeable items. It contains eight BrainVision serializations of numeric arrays exported from MATLAB files in the source Harvard Dataverse deposit. The exports lost their original variable names and axis definitions, so they are not suitable for quantitative analysis or as participant recordings.",
+  "methods_description": "The source study recorded EEG with a Magstim EGI 256-electrode net and a Net Amps 400 amplifier, with a Cz reference and 1,000 Hz sampling. Induced power was estimated in cortical regions before deposition. A converter then selected the largest numeric array in each readable MATLAB file and wrote the first eight successful exports as BrainVision files.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -50,7 +50,7 @@
     {
       "identifier": "10.1038/s42003-026-10668-0",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -71,5 +71,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "83586a92d1d06004082a45881167772fe28638a2f67eb8699fb7d15398be0eb3"
+  "source_hash": "e322c1dca9d4823eee1877c47ebd1b9eec63cce4a4780127e802af521a40e3c9"
 }
