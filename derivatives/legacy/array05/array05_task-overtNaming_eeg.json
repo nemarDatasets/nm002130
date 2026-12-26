@@ -1,0 +1,13 @@
+{
+  "TaskName": "overtNaming",
+  "SamplingFrequency": 250.0,
+  "PowerLineFrequency": 60,
+  "SoftwareFilters": "n/a",
+  "EEGReference": "Cz at acquisition. The exported arrays contain derived power.",
+  "EEGChannelCount": 0,
+  "TaskDescription": "Overt object naming. Each export represents an array from the induced power analysis. The 250 Hz grid is an export setting.",
+  "Manufacturer": "Magstim EGI",
+  "ManufacturersModelName": "Net Amps 400",
+  "MiscChannelCount": 40,
+  "Description": "Induced power matrix exported as a BrainVision file. Axis identity, physical scale and source variable name were lost in conversion."
+}

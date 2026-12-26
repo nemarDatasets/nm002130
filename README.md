@@ -1,35 +1,41 @@
 # Strong and Weak primeability analyses
 
-This incomplete derivative contains eight BrainVision exports from an overt object naming analysis of induced EEG power. **Do not use these exports as participant recordings or for quantitative analysis.** The original conversion lost the source variable names and axis definitions.
+This EEG derivative contains six induced power time courses for each of 40 people who named pictured objects aloud. It covers three region, frequency and primeability combinations from the overt naming analysis. There are no raw scalp recordings or resting-state trials.
 
 ## Source
 
-Adrian Gilmore (2026), *Strong and Weak primeability analyses*, Harvard Dataverse, version 1.0, [doi:10.7910/DVN/MXW0OY](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/MXW0OY). The source and this conversion use CC-BY-4.0 (see LICENSE).
+Adrian Gilmore (2026), *Strong and Weak primeability analyses*, Harvard Dataverse, version 1.0, [10.7910/DVN/MXW0OY](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/MXW0OY). The source and this derivative use CC-BY-4.0 (see LICENSE).
 
-The [study](https://doi.org/10.1038/s42003-026-10668-0) links to the [NamingEEGfMRI collection](https://dataverse.harvard.edu/dataverse/NamingEEGfMRI). Figure 5 describes the comparison of strongly and weakly primeable objects in the overt naming group.
+The [paper](https://doi.org/10.1038/s42003-026-10668-0) links to the [NamingEEGfMRI collection](https://dataverse.harvard.edu/dataverse/NamingEEGfMRI). Figure 5 describes the within-participant analysis of primeability and repetition.
 
-## Task and scope
+## Scope and condition key
 
-In `task-overtNaming`, participants named pictured objects aloud. The source analysis compares novel and repeated items in 40 participants. The source file names use SS for strongly primeable items and FW for weakly primeable items. The 56 MATLAB files cover four regions, seven frequency bands and two primeability groups. The separate behavioral effect-size table and native MATLAB files are omitted. The source contains no resting-state recordings.
+The source contains 56 MATLAB files and one behavioral table. Of the 48 BrainVision file sets, 40 are participant derivatives and 8 are superseded exports. The participant series come from the three files below, whose checksums match the version 1.0 inventory. The remaining 53 MATLAB files were unavailable for verification during reconstruction. The behavioral effect sizes and the restricted time windows in the `*_fdr` variables are outside this full-epoch power subset. The native MATLAB files and original participant identifiers are omitted.
 
-The converter sorted candidate files by decreasing size, selected the largest eligible numeric array in each readable MATLAB file and retained the first eight successful exports. It assigned consecutive folder labels to arrays. The eight rows of `participants.tsv` index these folders and cannot establish individual identities or the number of people represented. Each export contains 40 rows of 3,501 values. Neither the dimensions nor file sizes establish which rows correspond to people. The precise input files, MATLAB variables, regions, bands and conditions for these eight exports remain unverified. Use the source files for analyses requiring those distinctions.
+| Series prefix | MATLAB file |
+| --- | --- |
+| FrontalAlphaFW | `src_induced_pwr_lh.FrontalCtxROI-lh_alpha_no_badch.no_emg90.no_eog.no_badRT.FW.overt.mat` |
+| FusiformDeltaSS | `src_induced_pwr_lh.FusiformCtxROI-lh_delta_no_badch.no_emg90.no_eog.no_badRT.SS.overt.mat` |
+| dACCAlphaFW | `src_induced_pwr_lh.dACC-lh_alpha_no_badch.no_emg90.no_eog.no_badRT.FW.overt.mat` |
 
-## File organization
+The prefix identifies the region, band and primeability group. Frontal and fusiform refer to left cortex. dACC refers to the dorsal anterior cingulate region. FW means weakly primeable and SS means strongly primeable. Each prefix has two suffixes, Novel for `nov` and Repeat for `rep`. Only the three combinations listed here are available for analysis. Comparing SS with FW across these files would confound primeability with region and frequency.
 
-Each `sub-*/eeg/` directory holds one exported matrix. The BrainVision header (`.vhdr`) links to the numeric file (`.eeg`) and the marker file (`.vmrk`). The marker files have no event entries. The EEG JSON sidecar describes the source acquisition and the export grid. Each `*_channels.tsv` lists the 40 matrix rows as MISC, with definitions in `task-overtNaming_channels.json`. The root `participants.json` explains the folder labels in `participants.tsv`.
+## Layout and axes
 
-## Acquisition and export
+The `task-overtNaming` label denotes naming a picture aloud. Each source matrix has 40 participant rows and 3,501 time columns. The three `subjs` vectors contain the same 40 distinct entries in the same order. A single random permutation across all six series assigns anonymous folders. Each row of `participants.tsv` represents one person.
 
-The study used a Magstim EGI 256-electrode net, Net Amps 400 amplifier, Cz reference and 1,000 Hz sampling. The authors processed the EEG and estimated induced power in cortical regions before deposition.
+Each participant's `eeg/` folder contains a BrainVision header, binary data and an empty marker file, plus an EEG JSON sidecar and a channel table. The 6 MISC channels store trial averages. The sidecar gives the source file and variable for every channel. The source `t` vector runs from −0.500 to 3.000 seconds inclusive in 0.001-second steps. Picture onset is sample 501 counting from one. These averages contain no individual trial events.
 
-The export software assigned generic row names and applied a magnitude-based scaling rule. The BrainVision headers encode 250 Hz and microvolts. The converter used 250 Hz as its fallback rate and wrote microvolts regardless of the original array units. Neither the header interval nor the voltage scale establishes the physical units of the power matrices. The nominal duration in automated quality reports measures the serialized arrays only. Subject counts in those reports count export folders.
+## Acquisition and processing
+
+The researchers used a Magstim EGI 256-electrode net and Net Amps 400 amplifier with Cz reference at 1000 Hz. They estimated cortical activity, standardized time-frequency power relative to the prestimulus baseline and averaged across epochs. The export retains the 1000 Hz time grid and writes the source values as float32 with resolution 1. Unit `1` denotes dimensionless standardized power. The nominal duration in `derivatives/neuralreport/` sums the exported time grids and cannot measure experiment duration.
+
+## Superseded exports
+
+`derivatives/legacy/` preserves 8 earlier matrices of 40 rows each for provenance only. Their original converter indexed arrays as people and assigned a 250 Hz grid and microvolt scale without source support. None of the eight matched the six full matrices above after normalization. Their original file and variable assignments remain unresolved. Exclude them from analysis and participant counts. NeuralReport covers only the 40 reconstructed participant files.
 
 ## Ethics
 
 The [overt naming methods](https://doi.org/10.1038/s42003-026-10668-0) state
 
 > Informed consent was obtained from all participants, and the experiment was approved by the NIH Institutional Review Board (Protocol 93-M-0170; clinical trials number NCT00001360).
-
-## Quality report
-
-The report in `derivatives/neuralreport/` covers all eight exports. It checks file readability and signal quality within the limits of the export settings.

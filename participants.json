@@ -1,12 +1,5 @@
 {
   "participant_id": {
-    "Description": "Legacy export folder identifier assigned per array. It cannot be interpreted as a verified individual participant."
-  },
-  "age": {
-    "Description": "Age",
-    "Units": "years"
-  },
-  "sex": {
-    "Description": "Sex"
+    "Description": "Anonymous identifier for one participant in the overt naming analysis. The same person contributes all six time courses."
   }
 }

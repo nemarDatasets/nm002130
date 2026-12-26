@@ -1,13 +1,53 @@
 {
   "TaskName": "overtNaming",
-  "SamplingFrequency": 250.0,
-  "PowerLineFrequency": 60,
-  "SoftwareFilters": "n/a",
-  "EEGReference": "Cz at acquisition. The exported arrays contain derived power.",
-  "EEGChannelCount": 0,
-  "TaskDescription": "Overt object naming. Each export represents an array from the induced power analysis. The 250 Hz grid is an export setting.",
+  "TaskDescription": "Overt picture naming. Each row is an induced power time course averaged over trials of one condition.",
   "Manufacturer": "Magstim EGI",
   "ManufacturersModelName": "Net Amps 400",
-  "MiscChannelCount": 40,
-  "Description": "Induced power matrix exported as a BrainVision file. Axis identity, physical scale and source variable name were lost in conversion."
+  "EEGReference": "Cz during acquisition. Source-space power has no voltage reference.",
+  "SamplingFrequency": 1000,
+  "PowerLineFrequency": 60,
+  "SoftwareFilters": "n/a",
+  "EEGChannelCount": 0,
+  "MiscChannelCount": 6,
+  "RecordingDuration": 3.501,
+  "Description": "One time grid per participant spanning -0.5 through 3.0 seconds relative to picture onset. Unit 1 denotes dimensionless power after baseline standardization.",
+  "TimeOriginSeconds": -0.5,
+  "PowerSeries": {
+    "FrontalAlphaFWNovel": {
+      "SourceFile": "src_induced_pwr_lh.FrontalCtxROI-lh_alpha_no_badch.no_emg90.no_eog.no_badRT.FW.overt.mat",
+      "SourceVariable": "nov",
+      "ItemHistory": "Novel",
+      "Primeability": "Weak"
+    },
+    "FrontalAlphaFWRepeat": {
+      "SourceFile": "src_induced_pwr_lh.FrontalCtxROI-lh_alpha_no_badch.no_emg90.no_eog.no_badRT.FW.overt.mat",
+      "SourceVariable": "rep",
+      "ItemHistory": "Repeat",
+      "Primeability": "Weak"
+    },
+    "FusiformDeltaSSNovel": {
+      "SourceFile": "src_induced_pwr_lh.FusiformCtxROI-lh_delta_no_badch.no_emg90.no_eog.no_badRT.SS.overt.mat",
+      "SourceVariable": "nov",
+      "ItemHistory": "Novel",
+      "Primeability": "Strong"
+    },
+    "FusiformDeltaSSRepeat": {
+      "SourceFile": "src_induced_pwr_lh.FusiformCtxROI-lh_delta_no_badch.no_emg90.no_eog.no_badRT.SS.overt.mat",
+      "SourceVariable": "rep",
+      "ItemHistory": "Repeat",
+      "Primeability": "Strong"
+    },
+    "dACCAlphaFWNovel": {
+      "SourceFile": "src_induced_pwr_lh.dACC-lh_alpha_no_badch.no_emg90.no_eog.no_badRT.FW.overt.mat",
+      "SourceVariable": "nov",
+      "ItemHistory": "Novel",
+      "Primeability": "Weak"
+    },
+    "dACCAlphaFWRepeat": {
+      "SourceFile": "src_induced_pwr_lh.dACC-lh_alpha_no_badch.no_emg90.no_eog.no_badRT.FW.overt.mat",
+      "SourceVariable": "rep",
+      "ItemHistory": "Repeat",
+      "Primeability": "Weak"
+    }
+  }
 }

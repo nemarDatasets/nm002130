@@ -20,12 +20,12 @@
   "EthicsApprovals": [
     "Informed consent was obtained from all participants, and the experiment was approved by the NIH Institutional Review Board (Protocol 93-M-0170; clinical trials number NCT00001360)."
   ],
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "GeneratedBy": [
     {
-      "Name": "pybv",
-      "Version": "0.8.1",
-      "Description": "BrainVision serialization of selected numeric arrays from a source-space induced power analysis. The export does not preserve variable names or verify the axes."
+      "Name": "Induced power export",
+      "Version": "1.0.4",
+      "Description": "Extract nov and rep for each participant from three MATLAB files, align on t and serialize dimensionless power in float32 BrainVision format."
     }
   ]
 }

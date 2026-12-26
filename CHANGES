@@ -1,3 +1,8 @@
+1.0.4	2026-12-26
+  - Rebuild overt naming derivatives for 40 participants from three verified MATLAB files in 10.7910/DVN/MXW0OY v1.0.
+  - Document the six condition series, participant and time axes, units and acquisition. Separate the eight superseded arrays from participant data.
+  - Regenerate NeuralReport for the participant derivatives.
+
 1.0.3	2026-12-26
   - Regenerate the quality report for all eight exported matrices.
 

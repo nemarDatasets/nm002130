@@ -1,6 +1,6 @@
 {
-  "Description": "Rows in a derived power array. E labels index matrix rows and do not locate scalp electrodes.",
   "description": {
-    "Description": "Interpretation and limits of each row label."
-  }
+    "Description": "Source region, frequency band, primeability and item history of the induced power series. See the source table in README.md."
+  },
+  "Description": "Six condition averages of baseline-standardized cortical power per participant."
 }
