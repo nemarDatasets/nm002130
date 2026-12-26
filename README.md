@@ -14,6 +14,10 @@ In `task-overtNaming`, participants named pictured objects aloud. The source ana
 
 The converter sorted candidate files by decreasing size, selected the largest eligible numeric array in each readable MATLAB file and retained the first eight successful exports. It assigned consecutive folder labels to arrays. The eight rows of `participants.tsv` index these folders and cannot establish individual identities or the number of people represented. Each export contains 40 rows of 3,501 values. Neither the dimensions nor file sizes establish which rows correspond to people. The precise input files, MATLAB variables, regions, bands and conditions for these eight exports remain unverified. Use the source files for analyses requiring those distinctions.
 
+## File organization
+
+Each `sub-*/eeg/` directory holds one exported matrix. The BrainVision header (`.vhdr`) links to the numeric file (`.eeg`) and the marker file (`.vmrk`). The marker files have no event entries. The EEG JSON sidecar describes the source acquisition and the export grid. Each `*_channels.tsv` lists the 40 matrix rows as MISC, with definitions in `task-overtNaming_channels.json`. The root `participants.json` explains the folder labels in `participants.tsv`.
+
 ## Acquisition and export
 
 The study used a Magstim EGI 256-electrode net, Net Amps 400 amplifier, Cz reference and 1,000 Hz sampling. The authors processed the EEG and estimated induced power in cortical regions before deposition.

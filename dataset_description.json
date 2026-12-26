@@ -20,7 +20,7 @@
   "EthicsApprovals": [
     "Informed consent was obtained from all participants, and the experiment was approved by the NIH Institutional Review Board (Protocol 93-M-0170; clinical trials number NCT00001360)."
   ],
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "GeneratedBy": [
     {
       "Name": "pybv",
