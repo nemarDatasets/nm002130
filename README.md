@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm002130-blue)](https://doi.org/10.82901/nemar.nm002130)
+
 # Strong and Weak primeability analyses
 
 This EEG derivative contains six induced power time courses for each of 40 people who named pictured objects aloud. It covers three region, frequency and primeability combinations from the overt naming analysis. There are no raw scalp recordings or resting-state trials.
