@@ -32,4 +32,4 @@ The [overt naming methods](https://doi.org/10.1038/s42003-026-10668-0) state
 
 ## Quality report
 
-The report in `derivatives/neuralreport/` covers six of the eight exports. Two were unavailable for this check. See the report README for the limits of these measurements.
+The report in `derivatives/neuralreport/` covers all eight exports. It checks file readability and signal quality within the limits of the export settings.

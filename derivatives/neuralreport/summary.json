@@ -1,16 +1,16 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-26T14:07:48+00:00",
+  "generated_at": "2026-12-26T14:15:43+00:00",
   "dataset_title": "Strong and Weak primeability analyses",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
   "tier": "light",
   "neuralreport_mode": "route_study+validate_study",
   "route_note": "",
-  "n_subjects": 6,
-  "n_recordings": 6,
-  "n_recordings_discovered": 6,
-  "recording_hours": 0.02334,
+  "n_subjects": 8,
+  "n_recordings": 8,
+  "n_recordings_discovered": 8,
+  "recording_hours": 0.03112,
   "sampling_frequencies_hz": [
     250.0
   ],
@@ -204,7 +204,7 @@
       "study": "NemarBidsEeg",
       "task": "Other",
       "device": "EEG",
-      "report": "nemarbidseeg/nemarbidseeg_light_20261226T140737Z_validation.html",
+      "report": "nemarbidseeg/nemarbidseeg_light_20261226T141529Z_validation.html",
       "snapshot_key": "nemarbidseeg_light",
       "figures": {},
       "primary": null,
@@ -222,36 +222,36 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "e9fe6b90fe35f8db",
+      "cache_root": "5410107a1223a764",
       "complete": true
     },
-    "generated_at": "2026-12-26T14:07:37+00:00",
-    "invocation_id": "09b97eab04944a9daae9092cc8bb0a40",
+    "generated_at": "2026-12-26T14:15:29+00:00",
+    "invocation_id": "06389abbf9f64339b2494ab2103e1cc0",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.00036194920539855957,
-        "overview": 0.0010831058025360107,
-        "data_volume": 0.0022238194942474365,
-        "study_overview": 0.70884108543396,
-        "sensor3d": 0.00043053925037384033,
-        "events": 0.013990610837936401,
-        "evoked": 1.1324882507324219e-05,
-        "decoding": 4.649162292480469e-06,
-        "drop_grid": 7.82310962677002e-06,
-        "encoding": 8.32974910736084e-06,
-        "connectivity": 6.9141387939453125e-06,
-        "config": 0.016830354928970337,
-        "runtime": 0.00036457180976867676
+        "verdict": 0.00027877092361450195,
+        "overview": 0.0009132623672485352,
+        "data_volume": 0.0033250004053115845,
+        "study_overview": 0.9047098755836487,
+        "sensor3d": 0.0005226433277130127,
+        "events": 0.01659417152404785,
+        "evoked": 8.791685104370117e-06,
+        "decoding": 4.395842552185059e-06,
+        "drop_grid": 5.990266799926758e-06,
+        "encoding": 6.079673767089844e-06,
+        "connectivity": 6.705522537231445e-06,
+        "config": 0.01945921778678894,
+        "runtime": 0.00041942298412323
       },
       "subject_compute": {},
       "extractor_prepare": {},
       "cluster": "auto",
       "mode": "cached",
-      "recorded_at": "2026-12-26T14:07:37+00:00",
+      "recorded_at": "2026-12-26T14:15:29+00:00",
       "context": {
         "study": "NemarBidsEeg",
         "task": null,
@@ -259,20 +259,20 @@
         "cluster": "auto",
         "analysis": "cdae9faa331f4af15da0ff50b943343f9f7714ae841aa309137813245dd8c59c"
       },
-      "total_s": 1.6405904442071915,
-      "accounted_s": 1.2568469643592834,
-      "overhead_s": 0.383743479847908,
+      "total_s": 1.773027703166008,
+      "accounted_s": 1.3798365145921707,
+      "overhead_s": 0.3931911885738373,
       "phases": {
-        "events loading (Study.run)": 0.3989153802394867,
-        "events url map": 0.00881434977054596,
-        "figures build": 0.003328576683998108,
-        "verdict": 0.000577285885810852,
-        "report + figures": 0.8452113717794418
+        "events loading (Study.run)": 0.2923780828714371,
+        "events url map": 0.01824420690536499,
+        "figures build": 0.00678214430809021,
+        "verdict": 0.0008619129657745361,
+        "report + figures": 1.061570167541504
       },
       "steps": {}
     },
-    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261226T140737Z_validation.single.html"
+    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261226T141529Z_validation.single.html"
   },
   "failures": [],
-  "coverage_note": "This check covers 6 of the eight exported matrices. Folder counts describe arrays, and the time scale comes from the conversion settings. The check cannot establish participant identity, original units or source variable names. Two files were unavailable during this check. The results apply only to the six files read."
+  "coverage_note": "This check covers 8 of the eight exported matrices. Folder counts describe arrays, and the time scale comes from the conversion settings. The check cannot establish participant identity, original units or source variable names."
 }

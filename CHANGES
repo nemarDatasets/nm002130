@@ -1,3 +1,6 @@
+1.0.3	2026-12-26
+  - Regenerate the quality report for all eight exported matrices.
+
 1.0.2	2026-12-26
   - Document file organization, matrix row labels and BrainVision marker coverage.
 
