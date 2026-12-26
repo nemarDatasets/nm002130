@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Strong and Weak primeability analyses",
-  "description": "An incomplete derivative of source-space induced EEG power analyses from an overt object naming study, comparing strongly and weakly primeable items. It contains eight BrainVision serializations of numeric arrays exported from MATLAB files in the source Harvard Dataverse deposit. The exports lost their original variable names and axis definitions, so they are not suitable for quantitative analysis or as participant recordings.",
-  "methods_description": "The source study recorded EEG with a Magstim EGI 256-electrode net and a Net Amps 400 amplifier, with a Cz reference and 1,000 Hz sampling. Induced power was estimated in cortical regions before deposition. A converter then selected the largest numeric array in each readable MATLAB file and wrote the first eight successful exports as BrainVision files.",
+  "description": "This BIDS derivative dataset provides induced power time courses from an EEG study in which 40 participants named pictured objects aloud. It contains six averaged, baseline-standardized source-level power series (novel and repeated trials) for three region, frequency and primeability combinations: left frontal alpha, left fusiform delta and dorsal anterior cingulate alpha. The series were exported in BrainVision format from MATLAB files of the source Harvard Dataverse deposit.",
+  "methods_description": "Data were recorded with a Magstim EGI 256-electrode net and Net Amps 400 amplifier (Cz reference, 1000 Hz). Cortical activity was estimated, time-frequency power was standardized relative to the prestimulus baseline and averaged across epochs. Per-participant series on a 1000 Hz grid from -0.5 to 3.0 s were exported as float32 BrainVision files.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -16,19 +16,19 @@
       "term": "EEG"
     },
     {
-      "term": "induced power"
+      "term": "picture naming"
     },
     {
-      "term": "object naming"
+      "term": "induced power"
     },
     {
       "term": "repetition priming"
     },
     {
-      "term": "oscillations"
+      "term": "primeability"
     },
     {
-      "term": "derivative dataset"
+      "term": "oscillations"
     }
   ],
   "related_identifiers": [
@@ -59,7 +59,7 @@
     "eeg"
   ],
   "sizes": [
-    "4.40 MB (18 files)"
+    "7.60 MB (58 files)"
   ],
   "formats": [
     ".eeg",
@@ -71,5 +71,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "e322c1dca9d4823eee1877c47ebd1b9eec63cce4a4780127e802af521a40e3c9"
+  "source_hash": "a7a2e08fd4f88f6195203f27b709000e099af1014f66d4484d8468d758c11e9f"
 }
