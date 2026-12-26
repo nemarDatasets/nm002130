@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Strong and Weak primeability analyses",
-  "description": "This BIDS derivative dataset provides induced power time courses from an EEG study in which 40 participants named pictured objects aloud. It contains six averaged, baseline-standardized source-level power series (novel and repeated trials) for three region, frequency and primeability combinations: left frontal alpha, left fusiform delta and dorsal anterior cingulate alpha. The series were exported in BrainVision format from MATLAB files of the source Harvard Dataverse deposit.",
-  "methods_description": "Data were recorded with a Magstim EGI 256-electrode net and Net Amps 400 amplifier (Cz reference, 1000 Hz). Cortical activity was estimated, time-frequency power was standardized relative to the prestimulus baseline and averaged across epochs. Per-participant series on a 1000 Hz grid from -0.5 to 3.0 s were exported as float32 BrainVision files.",
+  "description": "This derivative dataset provides induced power time courses for 40 participants who named pictured objects aloud during EEG recording. It contains six dimensionless standardized power series covering three combinations of cortical region, frequency band, and primeability group (strong versus weak) from an overt naming analysis. The series are trial-averaged and stored in BrainVision format. They were reconstructed from a Harvard Dataverse source deposit.",
+  "methods_description": "EEG was recorded with a Magstim EGI 256-electrode net and Net Amps 400 amplifier, Cz reference, at 1000 Hz. Cortical activity was estimated, time-frequency power was standardized relative to the prestimulus baseline and averaged across epochs. Values were exported as float32 on a 1000 Hz time grid from -0.5 to 3.0 s relative to picture onset.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -16,10 +16,10 @@
       "term": "EEG"
     },
     {
-      "term": "picture naming"
+      "term": "induced power"
     },
     {
-      "term": "induced power"
+      "term": "picture naming"
     },
     {
       "term": "repetition priming"
@@ -59,7 +59,7 @@
     "eeg"
   ],
   "sizes": [
-    "7.60 MB (58 files)"
+    "7.48 MB (49 files)"
   ],
   "formats": [
     ".eeg",
@@ -71,5 +71,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "a7a2e08fd4f88f6195203f27b709000e099af1014f66d4484d8468d758c11e9f"
+  "source_hash": "e64762dccb89f23551d43009e37a2016e0b4dc9e3655e6b619348ccd439b58a2"
 }
